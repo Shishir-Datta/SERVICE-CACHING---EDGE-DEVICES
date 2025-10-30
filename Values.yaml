@@ -1,0 +1,89 @@
+caching:
+  enabled: true
+  services:
+  - name: add-service
+    deploy: true
+    node: worker-1
+    resources:
+      limits:
+        cpu: 200m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    size: 250
+
+  - name: emotion-service
+    deploy: true
+    node: worker-2
+    resources:
+      limits:
+        cpu: 400m
+        memory: 512Mi
+      requests:
+        cpu: 200m
+        memory: 256Mi
+    size: 400
+
+  - name: object-service
+    deploy: true
+    node: worker-3
+    resources:
+      limits:
+        cpu: 200m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    size: 600
+
+  - name: sqrt-service
+    deploy: true
+    node: k8s-control-fd
+    resources:
+      limits:
+        cpu: 150m
+        memory: 256Mi
+      requests:
+        cpu: 50m
+        memory: 128Mi
+    size: 150
+
+  - name: power-service
+    deploy: true
+    node: worker-1
+    resources:
+      limits:
+        cpu: 200m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    size: 300
+
+  - name: socket-server-service
+    deploy: true
+    node: worker-2
+    resources:
+      limits:
+        cpu: 200m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    size: 200
+
+  - name: sub-service
+    deploy: true
+    node: worker-3
+    resources:
+      limits:
+        cpu: 200m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 128Mi
+    size: 220
+
+#All services are activated here
+
